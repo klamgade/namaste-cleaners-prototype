@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Prototype preview: blocked from search. Change to Allow at launch.

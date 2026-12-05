@@ -1,0 +1,107 @@
+{
+  "_note": "Service and sector flags. offered:false entries are built but hidden until the owner confirms.",
+  "sectors": [
+    {
+      "id": "office",
+      "name": "Office cleaning",
+      "group": "business",
+      "offered": true
+    },
+    {
+      "id": "construction",
+      "name": "Construction & builders clean",
+      "group": "business",
+      "offered": true
+    },
+    {
+      "id": "commercial",
+      "name": "Commercial cleaning (retail, gyms, studios)",
+      "group": "business",
+      "offered": true
+    },
+    {
+      "id": "childcare",
+      "name": "Childcare centre cleaning",
+      "group": "business",
+      "offered": true
+    },
+    {
+      "id": "school",
+      "name": "School cleaning",
+      "group": "business",
+      "offered": true
+    },
+    {
+      "id": "end-of-lease",
+      "name": "End of lease / move-out clean",
+      "group": "home",
+      "offered": true
+    },
+    {
+      "id": "home-regular",
+      "name": "Regular home clean",
+      "group": "home",
+      "offered": true
+    },
+    {
+      "id": "deep-clean",
+      "name": "One-off deep clean",
+      "group": "home",
+      "offered": true
+    },
+    {
+      "id": "carpet",
+      "name": "Carpet steam cleaning",
+      "group": "specialist",
+      "offered": true
+    },
+    {
+      "id": "upholstery",
+      "name": "Upholstery steam cleaning",
+      "group": "specialist",
+      "offered": true
+    },
+    {
+      "id": "windows",
+      "name": "Window cleaning",
+      "group": "specialist",
+      "offered": true
+    },
+    {
+      "id": "ndis",
+      "name": "NDIS cleaning support",
+      "group": "care",
+      "offered": true
+    },
+    {
+      "id": "aged-care",
+      "name": "Aged care cleaning",
+      "group": "care",
+      "offered": true
+    },
+    {
+      "id": "strata",
+      "name": "Strata and common-area cleaning",
+      "group": "business",
+      "offered": false
+    },
+    {
+      "id": "medical",
+      "name": "Medical and dental clinic cleaning",
+      "group": "business",
+      "offered": false
+    },
+    {
+      "id": "airbnb",
+      "name": "Airbnb / short-stay turnovers",
+      "group": "home",
+      "offered": false
+    },
+    {
+      "id": "warehouse",
+      "name": "Warehouse and light industrial",
+      "group": "business",
+      "offered": false
+    }
+  ]
+}

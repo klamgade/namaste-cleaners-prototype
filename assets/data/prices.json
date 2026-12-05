@@ -1,0 +1,309 @@
+{
+  "_note": "Single source for every price on the site. All figures are the 'from' prices shown on the current Wix site (read 5 Dec 2026). The site lists different figures on different pages, so every figure seen is kept in 'site_figures'. Nothing here is confirmed by the owner. Currency AUD; GST status [[CONFIRM: prices include GST?]].",
+  "currency": "AUD",
+  "gst_included": null,
+  "show_unconfirmed_estimates": true,
+  "services": [
+    {
+      "id": "office",
+      "name": "Office cleaning",
+      "group": "business",
+      "unit": "visit",
+      "site_figures": [
+        120,
+        129
+      ],
+      "duration": null,
+      "confirmed": false,
+      "offered": true,
+      "keywords": [
+        "office",
+        "offices",
+        "desk",
+        "desks",
+        "workspace",
+        "co-working",
+        "coworking",
+        "boardroom",
+        "meeting room",
+        "kitchenette"
+      ]
+    },
+    {
+      "id": "construction",
+      "name": "Construction & builders clean",
+      "group": "business",
+      "unit": "visit",
+      "site_figures": [
+        150,
+        299
+      ],
+      "duration": null,
+      "confirmed": false,
+      "offered": true,
+      "keywords": [
+        "construction",
+        "builder",
+        "builders",
+        "building site",
+        "site clean",
+        "handover",
+        "post-build",
+        "post build",
+        "renovation",
+        "reno",
+        "townhouse handover",
+        "new build",
+        "dust",
+        "de-dust"
+      ]
+    },
+    {
+      "id": "commercial",
+      "name": "Commercial cleaning (retail, gyms, studios)",
+      "group": "business",
+      "unit": "visit",
+      "site_figures": [
+        299
+      ],
+      "duration": null,
+      "confirmed": false,
+      "offered": true,
+      "keywords": [
+        "commercial",
+        "retail",
+        "shop",
+        "store",
+        "showroom",
+        "gym",
+        "studio",
+        "cafe",
+        "café",
+        "restaurant",
+        "salon"
+      ]
+    },
+    {
+      "id": "childcare",
+      "name": "Childcare centre cleaning",
+      "group": "business",
+      "unit": "visit",
+      "site_figures": [
+        180
+      ],
+      "duration": "approx. 3 hr",
+      "confirmed": false,
+      "offered": true,
+      "keywords": [
+        "childcare",
+        "child care",
+        "daycare",
+        "day care",
+        "kindergarten",
+        "preschool",
+        "early learning"
+      ]
+    },
+    {
+      "id": "school",
+      "name": "School cleaning",
+      "group": "business",
+      "unit": "visit",
+      "site_figures": [
+        120
+      ],
+      "duration": "approx. 3 hr",
+      "confirmed": false,
+      "offered": true,
+      "keywords": [
+        "school",
+        "classroom",
+        "classrooms",
+        "college"
+      ]
+    },
+    {
+      "id": "end-of-lease",
+      "name": "End of lease / move-out clean",
+      "group": "home",
+      "unit": "visit",
+      "site_figures": [
+        180,
+        249,
+        250
+      ],
+      "duration": "approx. 4 hr",
+      "confirmed": false,
+      "offered": true,
+      "keywords": [
+        "end of lease",
+        "end-of-lease",
+        "bond",
+        "move out",
+        "move-out",
+        "moving out",
+        "move in",
+        "move-in",
+        "vacate",
+        "vacating",
+        "rental",
+        "lease"
+      ]
+    },
+    {
+      "id": "home-regular",
+      "name": "Regular home clean",
+      "group": "home",
+      "unit": "visit",
+      "site_figures": [
+        80,
+        99,
+        149
+      ],
+      "duration": null,
+      "confirmed": false,
+      "offered": true,
+      "keywords": [
+        "regular",
+        "weekly home",
+        "fortnightly home",
+        "house clean",
+        "home clean",
+        "general clean",
+        "housekeeping",
+        "apartment",
+        "unit clean"
+      ]
+    },
+    {
+      "id": "deep-clean",
+      "name": "One-off deep clean",
+      "group": "home",
+      "unit": "visit",
+      "site_figures": [
+        180,
+        189,
+        249
+      ],
+      "duration": null,
+      "confirmed": false,
+      "offered": true,
+      "keywords": [
+        "deep clean",
+        "deep-clean",
+        "spring clean",
+        "one-off",
+        "one off",
+        "top to bottom",
+        "reset"
+      ]
+    },
+    {
+      "id": "carpet",
+      "name": "Carpet steam cleaning",
+      "group": "specialist",
+      "unit": "room",
+      "unit_plural": "rooms",
+      "site_figures": [
+        39
+      ],
+      "duration": null,
+      "confirmed": false,
+      "offered": true,
+      "keywords": [
+        "carpet",
+        "carpets",
+        "rug",
+        "rugs"
+      ]
+    },
+    {
+      "id": "upholstery",
+      "name": "Upholstery steam cleaning",
+      "group": "specialist",
+      "unit": "sofa",
+      "unit_plural": "sofas",
+      "site_figures": [
+        89
+      ],
+      "duration": null,
+      "confirmed": false,
+      "offered": true,
+      "keywords": [
+        "sofa",
+        "sofas",
+        "couch",
+        "couches",
+        "upholstery",
+        "lounge suite",
+        "armchair"
+      ]
+    },
+    {
+      "id": "windows",
+      "name": "Window cleaning",
+      "group": "specialist",
+      "unit": "visit",
+      "site_figures": [
+        79,
+        180
+      ],
+      "duration": null,
+      "confirmed": false,
+      "offered": true,
+      "keywords": [
+        "window",
+        "windows",
+        "glass",
+        "glazing"
+      ]
+    },
+    {
+      "id": "ndis",
+      "name": "NDIS cleaning support",
+      "group": "care",
+      "unit": "visit",
+      "site_figures": [
+        65,
+        99
+      ],
+      "duration": "approx. 2 hr",
+      "confirmed": false,
+      "offered": true,
+      "keywords": [
+        "ndis",
+        "disability",
+        "participant",
+        "support worker",
+        "carer"
+      ]
+    },
+    {
+      "id": "aged-care",
+      "name": "Aged care cleaning",
+      "group": "care",
+      "unit": "visit",
+      "site_figures": [
+        60,
+        99
+      ],
+      "duration": "approx. 2 hr",
+      "confirmed": false,
+      "offered": true,
+      "keywords": [
+        "aged care",
+        "aged-care",
+        "elderly",
+        "senior",
+        "seniors",
+        "nursing",
+        "retirement",
+        "grandma",
+        "grandmother",
+        "grandpa",
+        "mum's place",
+        "dad's place"
+      ]
+    }
+  ]
+}

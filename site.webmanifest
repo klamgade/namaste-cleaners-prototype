@@ -1,0 +1,21 @@
+{
+  "name": "Namaste Aussie Cleaners",
+  "short_name": "Namaste Clean",
+  "description": "Eco steam cleaning for Sydney offices, sites and homes. Get a price range and call the team.",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1F6B4A",
+  "background_color": "#EEF6F5",
+  "icons": [
+    {"src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "assets/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Get a quote", "url": "contact.html"},
+    {"name": "Call us", "url": "call.html"},
+    {"name": "Book a site walk-through", "url": "contact.html?type=walkthrough"}
+  ]
+}
